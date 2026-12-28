@@ -1,19 +1,20 @@
-# Mahugnon Gildas Dadjo
+## Mahugnon Gildas Dadjo
 
-**Teaching and Research Assistant at ENSEEIHT — Toulouse INP**  
-**Optimization · Optimal Control · Machine Learning · Energy Systems**
+  
+**Optimization  · Machine Learning · Energy Systems**
 
-I am an applied mathematician working on optimization, control theory and nonlinear dynamical systems. I completed my Ph.D. in Mathematics and Applications at the University of Montpellier in September 2025, with research on optimal control and observer design for agricultural fertigation systems.
+I am an applied mathematician working on optimization, machine learning and state and parameters estimation. I completed my Ph.D. at the University of Montpellier in September 2025, with research on optimal control and observer design for agricultural fertigation systems.
 
-My next goal is to specialize in **energy systems optimization** through the **Mastère Spécialisé Optimisation des Systèmes Énergétiques (OSE)**. I want to bring together my background in mathematical optimization and control with my teaching experience in Machine Learning and Deep Learning, and apply these methods to energy forecasting, system operation and decision-making under constraints.
+My next goal is to specialize in **energy systems optimization** . I want to bring together my background in mathematical optimization and control with my teaching experience in Machine Learning and Deep Learning, and apply these methods to energy forecasting, system operation and decision-making under constraints.
 
 ## 🔎 Research interests
-
+- Energy systems optimization: renewable generation, storage and operation under uncertainty
+- Machine Learning and Deep Learning for dynamical-system and energy applications
+- State and parameter estimation, adaptive observers and robustness
 - Mathematical and numerical optimization
 - Optimal control, viability theory and constrained dynamical systems
-- State and parameter estimation, adaptive observers and robustness
-- Machine Learning and Deep Learning for dynamical-system and energy applications
-- Energy systems optimization: renewable generation, storage and operation under uncertainty
+
+
 
 ## ⚡ Energy systems portfolio direction
 
@@ -46,10 +47,7 @@ Teaching includes numerical optimization, scientific computing and Machine Learn
 
 Developed optimal-control and observer-design methods for agricultural fertigation. The work addressed setpoint tracking in interconnected bioreactors for wastewater reuse in agriculture, where the desired setpoint comes from an optimal-control problem and key states—such as soil nitrogen—as well as model parameters are uncertain. The research combined constrained optimization, viability analysis and robust adaptive estimation.
 
-### Research internship — L2S, CentraleSupélec
-*Gif-sur-Yvette, France · May – September 2021*
 
-Worked on control and optimization for constrained dynamical systems.
 
 ## 📚 Selected publications
 
@@ -59,15 +57,6 @@ Worked on control and optimization for constrained dynamical systems.
 - **Minimal Water Consumption for a Crop Fertirrigation Model** — ECC, 2024. [DOI](https://doi.org/10.23919/ECC64448.2024.10591095)
 - **An Adaptive Observer for Time-Varying Nonlinear Systems – Application to a Crop Irrigation Model** — IEEE Conference on Decision and Control (CDC), 2023. [DOI](https://doi.org/10.1109/CDC49753.2023.10384304)
 
-## 📰 News
-
-- **March 2026:** Qualified for CNU sections 25, 26 and 61 in mathematics, applied mathematics and automatic control.
-- **September 2025:** Defended my Ph.D. thesis and started as a teaching and research assistant at ENSEEIHT.
-- **July 2025:** *Synthesis of Optimal Control Under State Constraints for Crop Fertigation* accepted for publication in JOTA.
-
-## 🧑‍🏫 Teaching highlights
-
-At ENSEEIHT, I teach numerical optimization (optimality conditions, constrained optimization, KKT conditions, Newton and quasi-Newton methods), scientific computing, Machine Learning and Deep Learning. Previous teaching experience at the Faculty of Sciences and Polytech Montpellier included multivariable calculus, integration, linear algebra and differential systems.
 
 ## 🛠️ Methods and tools
 
@@ -75,6 +64,3 @@ At ENSEEIHT, I teach numerical optimization (optimality conditions, constrained 
 **Machine Learning:** NumPy, scikit-learn, perceptrons, linear SVMs, decision trees, bagging and AdaBoost  
 **Scientific computing:** MATLAB, Scilab, Julia (Control Toolbox), Python, LaTeX
 
-## 🌱 Beyond research
-
-I co-led the BOUM SMAI project for young researchers, *BOUge tes Mathématiques*, to encourage collaboration and exchange in applied mathematics through research events and workshops.
