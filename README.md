@@ -1,92 +1,101 @@
-# Optimization & Machine Learning
+# Hi, I'm Ahouahounko Télesphore Guidjime Adinsi 👋
 
-Welcome! This profile presents my work on **optimization methods**, **machine learning**, and **sustainable energy systems**.
+**Data Scientist · Statistician · AI/ML Engineer · YouTuber**
 
-## Focus Areas
-- **Optimization**: existence and uniqueness of solutions, convex analysis, numerical methods
-- **Machine learning**: neural networks with Keras / TensorFlow
-- **Applied mathematics & control**: modeling and analysis of dynamical systems, with applications to sustainable energy
+I am a Data Scientist and AI/ML Engineer with over three years of experience in data science. I specialize in Machine Learning, Deep Learning, Natural Language Processing and Generative AI using Large Language Models (LLMs).
 
-## Tools
-Python · NumPy · Keras · TensorFlow · MATLAB · LaTeX · Git
-# Decision Trees: A Mathematical Formulation
+I develop advanced statistical models and data-driven solutions that improve business operations, from data preparation and model training to deployment and production monitoring.
 
-# Decision Trees: A Mathematical Formulation
+## 🚀 About Me
 
-## Intuition
+- Open to opportunities in Data Science and AI.
+- Interested in deploying open-source LLMs, Retrieval-Augmented Generation (RAG), fine-tuning and advanced conversational applications.
+- Comfortable with Python, R, C/C++, TensorFlow, PyTorch and major cloud platforms.
 
-A decision tree searches for a partition of the feature space $`\mathcal{X}`$ such that the values of $`Y`$ within each cell of the partition are as close as possible to one another. In other words, it looks for regions that are **homogeneous with respect to $`Y`$**.
+## 🏢 Professional Experience
 
-## Setting
+### Data Scientist / Generative AI
+**Sanctuaire / Startup — Paris, France**  
+*January 2024 – March 2024*
 
-Let $`(x_i, y_i)_{i=1,\dots,n}`$ be a training sample, with $`x_i \in \mathcal{X} \subset \mathbb{R}^p`$ and $`y_i \in \mathbb{R}`$.
+- Implemented open-source LLMs, including Hugging Face models, for tailored business applications.
+- Enhanced LLM capabilities using Retrieval-Augmented Generation (RAG).
+- Developed algorithms for data matching and ranking.
 
-## Regression
+### Data Scientist / Statistician
+**Abeille Assurances — Bois-Colombes, France**  
+*November 2022 – September 2023*
 
-The tree seeks a partition $`\mathcal{P} = \{R_1, \dots, R_K\}`$ of $`\mathcal{X}`$, i.e.
+- Developed Machine Learning models for fraud detection and customer behavior prediction.
+- Improved risk assessment and customer segmentation.
+- Deployed scalable Machine Learning solutions on AWS.
 
-```math
-\mathcal{X} = \bigcup_{k=1}^{K} R_k, \qquad R_k \cap R_l = \emptyset \quad (k \neq l)
-```
+### Research Data Scientist / Machine Learning Intern
+**ENS Ulm / LIS — Paris, France**  
+*May 2022 – August 2022*
 
-that minimizes the within-region variability of $`Y`$:
+- Worked on generalizing U-statistics for structured multi-level samples.
+- Implemented practical estimators in a user-friendly software package.
 
-```math
-\min_{\mathcal{P}} \sum_{k=1}^{K} \sum_{i : x_i \in R_k} \left(y_i - \bar{y}_{R_k}\right)^2
-```
+### Consultant Statistician / Data Analyst
+**INStaD Benin — Cotonou, Benin**  
+*January 2018 – September 2020*
 
-with
+- Analyzed economic trends and designed strategic analyses.
+- Produced recommendations to improve financial performance.
+- Built predictive models for social behavior and consumer dynamics.
+- Implemented automated data analysis systems to improve operational efficiency.
 
-```math
-\bar{y}_{R_k} = \frac{1}{|R_k|} \sum_{i : x_i \in R_k} y_i
-```
+## 🎓 Education
 
-This is the **within-region (intra-class) variance**. The resulting predictor is piecewise constant:
+- **Master's degree in Mathematics and Applications — Data Science, with honors**  
+  Paris-Saclay University / Institut Polytechnique de Paris, 2023
+- **Master's degree in Applied Mathematics — Statistics track: Data Science, with honors**  
+  Aix-Marseille University, Marseille, France, 2021–2022
+- **Bachelor's degree in Mathematics and Statistics**  
+  Aix-Marseille University / Lund University, 2020–2021
+- **Bachelor's degree in Mathematics**  
+  Abomey-Calavi University, Benin, 2014–2018
 
-```math
-\hat{f}(x) = \sum_{k=1}^{K} \bar{y}_{R_k} \, \mathbf{1}_{\{x \in R_k\}}
-```
+## 📜 Certifications
 
-## Structural constraint: recursive binary splitting
+*Available to add here.*
 
-Minimizing over all possible partitions is combinatorial (NP-hard). The tree therefore restricts the search to partitions obtained by **recursive axis-aligned binary splits**. At a node $`t`$ with region $`R_t`$, we choose a variable $`j`$ and a threshold $`s`$:
+## 🛠️ Technical Skills
 
-```math
-R_t^{-}(j,s) = \{x \in R_t : x_j \le s\}
-```
+### Languages and frameworks
+`Python` `R` `C/C++` `PyCUDA` `SAS` `Shapash` `Jupyter` `XGBoost` `Optuna` `dplyr`
 
-```math
-R_t^{+}(j,s) = \{x \in R_t : x_j > s\}
-```
+### Machine Learning and Deep Learning
+`TensorFlow` `Keras` `PyTorch` `Scikit-learn` `XGBoost` `Self-supervised Learning`
 
-and we pick
+### Generative AI
+`LLMs` `LangChain` `RAG` `ChatGPT` `OpenAI` `Hugging Face` `Mistral AI` `Amazon Bedrock` `LlamaIndex`
 
-```math
-(j^*, s^*) = \arg\min_{j,s} \left[ \sum_{i : x_i \in R_t^{-}(j,s)} \left(y_i - \bar{y}_{R_t^-}\right)^2 + \sum_{i : x_i \in R_t^{+}(j,s)} \left(y_i - \bar{y}_{R_t^+}\right)^2 \right]
-```
+### Data and databases
+`SQL` `SQLite` `PostgreSQL` `Cypher` `Neo4j`
 
-The algorithm is **greedy**: one split is optimized at a time, so the result is not globally optimal.
+### DevOps and cloud
+`Docker` `Kubernetes` `Jenkins` `CI/CD` `AWS` `S3` `AWS SageMaker` `Azure ML Studio` `GCP`
 
-## Classification
+### Data and visualization
+`Hadoop` `Spark` `Power BI` `Git` `GitHub` `Streamlit` `Gradio`
 
-If $`Y \in \{1,\dots,C\}`$, the variance is replaced by an impurity measure $`H`$ (Gini index or entropy):
+## 📈 Selected Projects
 
-```math
-\min_{\mathcal{P}} \sum_{k=1}^{K} \frac{n_k}{n} H(R_k)
-```
+- **LLM deployment at Sanctuaire:** NLP applications based on open-source LLMs and Retrieval-Augmented Generation.
+- **Fraud detection at Abeille Assurances:** Improved fraud detection accuracy by 25% using XGBoost and advanced customer scoring.
+- **Decision Tree:** A mathematical formulation of recursive binary partitioning for regression and classification.
 
-```math
-H_{\text{Gini}}(R_k) = \sum_{c=1}^{C} \hat{p}_{kc}\,(1 - \hat{p}_{kc})
-```
+## 🌐 Languages
 
-where $`\hat{p}_{kc}`$ is the proportion of class $`c`$ in $`R_k`$ and $`n_k = |\{i : x_i \in R_k\}|`$.
+- **English:** Native
+- **French:** Native
+- **Japanese:** Learning
+- **Fongbe, Adjagbe, Mina:** Native
 
-## Summary
+## 📬 Contact
 
-> A decision tree builds a partition $`\{R_1,\dots,R_K\}`$ of the covariate space $`\mathcal{X}`$ that minimizes the within-region heterogeneity of $`Y`$, measured by $`\sum_{k}\sum_{x_i\in R_k}(y_i-\bar{y}_{R_k})^2`$. The regions $`R_k`$ are homogeneous zones with respect to $`Y`$, obtained through successive binary splits $`\{x_j \le s\}`$ / $`\{x_j > s\}`$.
+- 📧 [optilearningservices@gmail.com](mailto:optilearningservices@gmail.com)
 
--  *Coming soon*: comparison of optimization algorithms (gradient descent, Newton, constrained methods)
--  *Coming soon*: neural networks on MNIST and CIFAR-10
-
-## Contact
-📧 [optilearningservices@gmail.com](mailto:optilearningservices@gmail.com)
+I enjoy connecting with people from different backgrounds. If you'd like to say hello, I'd be happy to talk.
